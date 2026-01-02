@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JAVA | QUIZ</title>
+    <link rel="icon" href="./assests/java-logo-11609365784e4gmvr3iyr.png" type="image/x-icon">
+    <style>
+        body{
+            background-color: #f0f8ff;
+            margin: 20px;
+        }
+        button{
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+        button:hover{
+            background-color: #add8e6;
+        }
+    </style>
+</head>
+<body>
+    <center>
+        <h1>Let's Start the Java Quiz!</h1>
+    </center><br> 
+     <center>
+        <p>This quiz will test your knowledge of Java programming.</p>
+    </center><br>
+    <form>
+       <fieldset>
+        <legend>1. Java is a __ language.</legend>
+        <input type="radio" name="q1"> Low-level<br>
+        <input type="radio" name="q1"> Machine-level<br>
+        <input type="radio" name="q1" value="correct"> High-level<br>
+        <input type="radio" name="q1"> Assembly-level<br>
+       </fieldset>
+       <br>
+       <fieldset>
+        <legend>2. Which keyword is used to create an object in Java?</legend>
+        <input type="radio" name="q2">  create<br>
+        <input type="radio" name="q2"> object<br>
+        <input type="radio" name="q2" value="correct">  new<br>
+        <input type="radio" name="q2">class<br>
+       </fieldset>
+       <fieldset>
+        <legend>3. Which method is the entry point of a Java program?</legend>
+         <input type="radio" name="q3">start()<br>
+        <input type="radio" name="q3">run()<br>
+        <input type="radio" name="q3" value="correct"> main()<br>
+        <input type="radio" name="q3"> init()<br>
+       </fieldset>
+       <br>
+       <fieldset>
+         <legend>4. Which of these is not a Java data type?</legend>
+         <input type="radio" name="q4"> int<br>
+        <input type="radio" name="q4"> float<br>
+        <input type="radio" name="q4"> boolean<br>
+        <input type="radio" name="q4" value="correct"> real<br>
+       </fieldset>
+       <br>
+       <fieldset>
+        <legend>5. Which symbol is used to end a statement in Java?</legend>
+        <input type="radio" name="q5">  :<br>
+        <input type="radio" name="q5"> .<br>
+        <input type="radio" name="q5" value="correct"> ;<br>
+        <input type="radio" name="q5">,<br>
+       </fieldset>
+       <br>
+       <fieldset>
+        <legend>6.Java programs are compiled into __.</legend>
+        <input type="radio" name="q6"> Machine code<br>
+        <input type="radio" name="q6" value="correct"> Bytecode<br>
+        <input type="radio" name="q6">  Source code<br>
+        <input type="radio" name="q6">Object code<br>
+       </fieldset>
+       <br>
+       <fieldset>
+        <legend>7. Which keyword is used to inherit a class in Java?</legend>
+        <input type="radio" name="q7"> implements<br>
+        <input type="radio" name="q7" value="correct">  extends<br>
+        <input type="radio" name="q7"> inherits <br>
+        <input type="radio" name="q7"> super<br>
+       </fieldset>
+       <br>
+       <fieldset>
+        <legend>8. Which loop is guaranteed to execute at least once?</legend>
+         <input type="radio" name="q8">  for<br>
+        <input type="radio" name="q8">  while<br>
+        <input type="radio" name="q8"value="correct"> do-while <br>
+        <input type="radio" name="q8"> foreach<br>
+       </fieldset>
+       <br>
+       <fieldset>
+        <legend>9. Which access specifier allows access from anywhere?</legend>
+        <input type="radio" name="q9">private<br>
+        <input type="radio" name="q9"> protected<br>
+        <input type="radio" name="q9">default <br>
+        <input type="radio" name="q9" value="correct">  public<br>
+       </fieldset><br>
+       <fieldset>
+        <legend>10. Which company originally developed Java?</legend>
+         <input type="radio" name="q10">Microsoft<br>
+        <input type="radio" name="q10"> Oracle<br>
+        <input type="radio" name="q10" value="correct"> Sun Microsystems <br>
+        <input type="radio" name="q10">   IBM<br>
+       </fieldset>
+    </form><br>
+      <center>
+        <button onclick="submitQuestion()">Submit</button>
+    </center>
+    <br>
+  <center>
+   <a href="python-quiz.html">⬅️Previous</a>|
+   <a href="c-quiz.html">Next➡️</a>
+  </center>
+  <script>
+    function submitQuestion(){
+        let score = 0;
+        totalQuestions = 10;
+
+        const q1 = document.querySelector('input[name=q1]:checked');
+        const q2 = document.querySelector('input[name=q2]:checked');
+        const q3 = document.querySelector('input[name=q3]:checked');
+        const q4 = document.querySelector('input[name=q4]:checked');
+        const q5 = document.querySelector('input[name=q5]:checked');
+        const q6 = document.querySelector('input[name=q6]:checked');
+        const q7 = document.querySelector('input[name=q7]:checked');
+        const q8 = document.querySelector('input[name=q8]:checked');
+        const q9 = document.querySelector('input[name=q9]:checked');
+        const q10 = document.querySelector('input[name=q10]:checked');
+
+        if(q1 && q1.value === 'correct') {
+            score++;
+        }
+        if(q2 && q2.value === 'correct') {
+            score++;
+        }
+        if(q3 && q3.value === 'correct') {
+            score++;
+        }
+        if(q4 && q4.value === 'correct') {
+            score++;
+        }
+        if(q5 && q5.value === 'correct') {
+            score++;
+        }
+        if(q6 && q6.value === 'correct') {
+            score++;
+        }
+        if(q7 && q7.value === 'correct') {
+            score++;
+        }
+        if(q8 && q8.value === 'correct') {
+            score++;
+        }
+        if(q9 && q9.value === 'correct') {
+            score++;
+        }
+        if(q10 && q10.value === 'correct') {
+            score++;
+        }
+        alert("Your Score"+ score + "out of  🎉" + totalQuestions);
+    }
+  </script>
+</body>
+</html>

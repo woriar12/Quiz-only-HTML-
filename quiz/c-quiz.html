@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C | QUIZ</title>
+    <link rel="icon" href="./assests/c-programming-icon-c-programming-language-logo-11562945679duaxtn3yq0.png" type="image/x-icon">
+    <style>
+        body{
+            background-color: #f0f8ff;
+            margin: 20px;
+        }
+        button{
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+        button:hover{
+            background-color: #add8e6;
+        }
+    </style>
+</head>
+<body>
+    <center>
+        <h1>Let's Start the C Quiz!</h1>
+    </center><br> 
+     <center>
+        <p>This quiz will test your knowledge of C programming.</p>
+    </center><br>
+    <form>
+       <fieldset>
+    <legend>1. Who developed the C programming language?</legend>
+    <input type="radio" name="q1"> James Gosling<br>
+    <input type="radio" name="q1"> Guido van Rossum<br>
+    <input type="radio" name="q1" value="correct"> Dennis Ritchie<br>
+    <input type="radio" name="q1"> Bjarne Stroustrup<br>
+</fieldset><br>
+
+<fieldset>
+    <legend>2. Which function is the starting point of a C program?</legend>
+    <input type="radio" name="q2"> start()<br>
+    <input type="radio" name="q2" value="correct"> main()<br>
+    <input type="radio" name="q2"> begin()<br>
+    <input type="radio" name="q2"> run()<br>
+</fieldset><br>
+
+<fieldset>
+    <legend>3. Which function is used to display output in C?</legend>
+    <input type="radio" name="q3"> print()<br>
+    <input type="radio" name="q3"> echo()<br>
+    <input type="radio" name="q3" value="correct"> printf()<br>
+    <input type="radio" name="q3"> output()<br>
+</fieldset><br>
+
+<fieldset>
+    <legend>4. Which header file is required for printf() and scanf()?</legend>
+    <input type="radio" name="q4"> stdlib.h<br>
+    <input type="radio" name="q4" value="correct"> stdio.h<br>
+    <input type="radio" name="q4"> string.h<br>
+    <input type="radio" name="q4"> math.h<br>
+</fieldset><br>
+
+<fieldset>
+    <legend>5. Which data type is used to store integers in C?</legend>
+    <input type="radio" name="q5"> float<br>
+    <input type="radio" name="q5" value="correct"> int<br>
+    <input type="radio" name="q5"> char<br>
+    <input type="radio" name="q5"> double<br>
+</fieldset><br>
+
+<fieldset>
+    <legend>6. Which data type is used to store a single character?</legend>
+    <input type="radio" name="q6"> int<br>
+    <input type="radio" name="q6"> float<br>
+    <input type="radio" name="q6" value="correct"> char<br>
+    <input type="radio" name="q6"> double<br>
+</fieldset><br>
+
+<fieldset>
+    <legend>7. Which function is used to take input from the user?</legend>
+    <input type="radio" name="q7"> printf()<br>
+    <input type="radio" name="q7" value="correct"> scanf()<br>
+    <input type="radio" name="q7"> input()<br>
+    <input type="radio" name="q7"> gets()<br>
+</fieldset><br>
+
+<fieldset>
+    <legend>8. Which symbol is used for comments in C?</legend>
+    <input type="radio" name="q8"> #<br>
+    <input type="radio" name="q8"> //<br>
+    <input type="radio" name="q8"> /* */<br>
+    <input type="radio" name="q8" value="correct"> // and /* */<br>
+</fieldset><br>
+
+<fieldset>
+    <legend>9. Which of the following is NOT a loop in C?</legend>
+    <input type="radio" name="q9"> for<br>
+    <input type="radio" name="q9"> while<br>
+    <input type="radio" name="q9"> do-while<br>
+    <input type="radio" name="q9" value="correct"> repeat<br>
+</fieldset><br>
+
+<fieldset>
+    <legend>10. Which statement is used to check conditions?</legend>
+    <input type="radio" name="q10"> for<br>
+    <input type="radio" name="q10"> while<br>
+    <input type="radio" name="q10" value="correct"> if<br>
+    <input type="radio" name="q10"> print<br>
+</fieldset>
+    </form>
+    <br>
+     <center>
+        <button onclick="submitQuestion()">Submit</button>
+    </center>
+    <br>
+  <center>
+   <a href="python-quiz.html">⬅️Previous</a>|
+   <a href="finish.html">Next➡️</a>
+  </center>
+  <script>
+    function submitQuestion(){
+        let score = 0;
+        totalQuestions = 10;
+
+        const q1 = document.querySelector('input[name=q1]:checked');
+        const q2 = document.querySelector('input[name=q2]:checked');
+        const q3 = document.querySelector('input[name=q3]:checked');
+        const q4 = document.querySelector('input[name=q4]:checked');
+        const q5 = document.querySelector('input[name=q5]:checked');
+        const q6 = document.querySelector('input[name=q6]:checked');
+        const q7 = document.querySelector('input[name=q7]:checked');
+        const q8 = document.querySelector('input[name=q8]:checked');
+        const q9 = document.querySelector('input[name=q9]:checked');
+        const q10 = document.querySelector('input[name=q10]:checked');
+
+        if(q1 && q1.value === 'correct') {
+            score++;
+        }
+        if(q2 && q2.value === 'correct') {
+            score++;
+        }
+        if(q3 && q3.value === 'correct') {
+            score++;
+        }
+        if(q4 && q4.value === 'correct') {
+            score++;
+        }
+        if(q5 && q5.value === 'correct') {
+            score++;
+        }
+        if(q6 && q6.value === 'correct') {
+            score++;
+        }
+        if(q7 && q7.value === 'correct') {
+            score++;
+        }
+        if(q8 && q8.value === 'correct') {
+            score++;
+        }
+        if(q9 && q9.value === 'correct') {
+            score++;
+        }
+        if(q10 && q10.value === 'correct') {
+            score++;
+        }
+        alert("Your Score"+ score + "out of  🎉" + totalQuestions);
+    }
+  </script>
+</body>
+</html>
